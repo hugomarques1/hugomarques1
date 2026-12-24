@@ -4,7 +4,7 @@
 
 I build web and AI-powered products and turn data into decisions. M.S. student in Cybersecurity and Data Analytics at UT Tyler, where I also work as a Web Developer Intern.
 
-Previously built an AI casting agent that suggests play-by-play announcers and commentators for every broadcast match across a 35-person roster, cutting weekly lineup planning from a two-hour meeting to a 30-minute review.
+At CazéTV/LiveMode, Brazil's leading digital sports broadcaster I built an AI casting agent that suggests play-by-play announcers and commentators for every broadcast match across a 35-person roster, cutting weekly lineup planning from a two-hour meeting to a 30-minute review.
 
 ### Tech
 Python · pandas · matplotlib · JavaScript · Firebase · Git
